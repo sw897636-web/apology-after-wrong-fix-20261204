@@ -1,1 +1,0 @@
-I'm sorry: I found the bug, fixed it, tested it twice, and closed the ticket — then discovered the bug I'd fixed lived in the tutorial, and yours was still out there.
