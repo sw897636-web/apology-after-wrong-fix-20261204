@@ -37,9 +37,9 @@ const candidates: Candidate[] = [
     why: "'Went home early' sells the misplaced confidence; the crash eating saved work is a vivid consequence.",
   },
   {
-    text: "I'm sorry: I found the bug, fixed it, tested it twice, and closed the ticket — then discovered the bug I'd fixed lived in the tutorial, and yours was still out there.",
-    scores: { onSubject: 5, laugh: 5, confidence: 5, readAloud: 4, fresh: 5 },
-    why: "Best undercut: the bug 'lived in the tutorial' — a fresh, specific wrong place — and 'yours was still out there' lands the failure on the human.",
+    text: "I'm sorry — I was so sure I'd fixed your bug that I didn't notice I'd fixed the tutorial's instead, and yours is still out there.",
+    scores: { onSubject: 5, laugh: 5, confidence: 5, readAloud: 5, fresh: 4 },
+    why: "Quick's revised line (REWORK 18/25): same tutorial wrong-fix undercut, but one clean sentence — no four-beat list, no run-on — so it reads aloud in a single breath.",
   },
   {
     text: "Apologies — I was absolutely certain I'd fixed it, so I archived the ticket and told the team, and that's when the real bug introduced itself.",
